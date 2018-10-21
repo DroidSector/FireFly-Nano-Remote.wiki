@@ -1,0 +1,14 @@
+Welcome to the RFM69-Esk8-Remote wiki!
+
+To build the remote you will need basic skills with a soldering iron, a good understanding of electronics and a little patience. The remote has shown to be very reliable, however, I can't guarantee that it works for you. Good luck!
+
+### Enclosure and inner mechanism
+The remote enclosure and inner mechanism consist of five different 3D-printed parts, a few bolts, and a spring. All 3D-printable parts for the remote can be found on Thingiverse.
+
+### Electronics
+The main electronics of the remote are an Adafruit Feather M0 Radio and a Hall Effect sensor. The electronics are powered by a lithium polymer battery with a nominal voltage of 3,7V and a capacity of 500-1000mAh. 
+
+A list of all items needed to build the remote can be found here ____
+
+### Software
+All software to the remote is ready to use and easy to install by using the Arduino IDE. You will need a micro USB cable to do so.
