@@ -8,7 +8,7 @@ The remote enclosure and inner mechanism consist of five different 3D-printed pa
 ### Electronics
 The main electronics of the remote are an Adafruit Feather M0 Radio and a Hall Effect sensor. The electronics are powered by a lithium polymer battery with a nominal voltage of 3,7V and a capacity of 500-1000mAh. 
 
-A list of all items needed to build the remote can be found here ____
+A list of all items needed to build the remote can be found[here](https://docs.google.com/spreadsheets/d/13rUPX8BsSac1AdnFAXx4dwR3XoQiU4FAKbunFaeW-oY/edit?usp=sharing).
 
 ### Software
 All software to the remote is ready to use and easy to install by using the Arduino IDE. You will need a micro USB cable to do so.
